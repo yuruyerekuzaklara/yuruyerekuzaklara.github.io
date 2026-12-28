@@ -40,25 +40,11 @@ header .ad{gap:10px}#geri{order:-1;gap:8px}@media(max-width:640px){header{gap:12
 .sira{overflow:hidden;padding:7%}.sira span{display:block;font:700 max(13px,5cqw)/1.3 var(--d)}.sira b{position:absolute;left:6%;bottom:-.06em;font:900 56cqw/.9 var(--d);letter-spacing:-.05em}.sira svg{position:absolute;inset:0;width:100%;height:100%}
 .alt{display:flex;align-items:center;gap:clamp(16px,3vw,32px);margin-top:clamp(32px,5vw,64px);padding-bottom:clamp(28px,4vw,48px)}.alt img{width:clamp(110px,16vw,180px);height:auto;flex:none}.alt h2{font-size:clamp(24px,3.4vw,40px);margin-bottom:8px}.alt p{max-width:46ch}
 @media(max-width:760px){.raf{grid-template-columns:repeat(2,minmax(0,1fr))}.bos{display:none}.giris{grid-template-columns:minmax(0,1fr)}.giris p{justify-self:start}}
-
-/* KESİTS: hikâye gibi akan kareler */
-#kes{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 18px;border:0;background:var(--isik);color:var(--ink);font:700 17px/1.2 var(--d);cursor:pointer}#kes svg{width:26px;height:26px;flex:none}#kes:hover{background:#ffdf7d}
-#kesits{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b1024;color:#fff;overflow:hidden}#kesits::backdrop{background:#0b1024}
-.ks{position:relative;height:100%;width:min(100vw,56.25vh);width:min(100vw,56.25dvh);margin:0 auto;overflow:hidden;background:#131b38;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
-.ks>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.ks .ark{inset:-8%;width:116%;height:116%;filter:blur(26px) brightness(.55)}.ks .on.yat{object-fit:contain}
-.ks .gol{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(8,12,32,.66),rgba(8,12,32,0) 17%,rgba(8,12,32,0) 56%,rgba(8,12,32,.84) 84%)}
-.ks .bar{position:absolute;z-index:3;top:max(10px,env(safe-area-inset-top));left:12px;right:12px;display:flex;gap:4px;pointer-events:none}.ks .bar i{flex:1;height:3px;background:rgba(255,255,255,.38);overflow:hidden}.ks .bar b{display:block;height:100%;width:100%;background:#fff;transform:scaleX(0);transform-origin:0 0}
-.ks .ust2{position:absolute;z-index:3;top:calc(max(10px,env(safe-area-inset-top)) + 10px);left:14px;right:4px;display:flex;align-items:center;gap:2px;font:700 17px/1.2 var(--d);pointer-events:none}.ks .ust2 span{flex:1}.ks .ust2 button{pointer-events:auto;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}.ks .ust2 svg{width:22px;height:22px}
-.ks .yon{position:absolute;z-index:1;top:0;bottom:0;border:0;background:none;cursor:pointer;padding:0}.ks .yon.g{left:0;width:33%}.ks .yon.i{right:0;width:67%}.ks .yon:focus-visible{outline-offset:-6px}
-.ks .kyz{position:absolute;z-index:2;left:20px;right:20px;bottom:max(26px,env(safe-area-inset-bottom));pointer-events:none}.ks .kyz p{font:700 16px/1.35 var(--d);color:var(--isik)}.ks .kyz h2{font-size:clamp(28px,8vw,38px);margin:4px 0 6px;outline:0}.ks .kyz small{display:block;font:500 16px/1.4 var(--d)}
-.ks .kyz a,.ks .kyz button{pointer-events:auto;display:inline-flex;align-items:center;min-height:48px;margin:16px 10px 0 0;padding:0 20px;border:0;background:#fff;color:var(--ink);font:700 17px/1.2 var(--d);text-decoration:none;cursor:pointer}.ks .kyz .ikinci{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
-#kesits :focus-visible{outline:3px solid var(--isik)}#kesits h2:focus-visible{outline:0}
-@media(max-width:640px){.bul{flex-wrap:wrap}#kes{flex:1 0 100%}}
 </style>
 <main id="raf-v">
 <div class="giris"><h1 data-en="Travel Routes">Gezi Yolları</h1><p data-en="Every country is an issue, every city a walking route.">Her ülke bir sayı, her şehir bir yürüyüş rotası.</p></div>
 <div class="sec" id="sec"></div>
-<div class="bul"><label class="gz" for="ara" id="ara-ad">Yer ara</label><input id="ara" type="search" autocomplete="off" enterkeyhint="search"><button id="zar"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff"/><path d="M20 8l-3.600 8.400L8 20l3.600-8.400z" fill="#8f3a28"/><path d="M8 20l3.600-8.400 4.800 4.800z" fill="#131b38"/></svg><span></span></button><button id="kes"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="8" y="3" width="12" height="22" rx="2" fill="#131b38"/><path d="M12 10l5 4-5 4z" fill="#fff"/><path d="M4.500 7v14M23.500 7v14" stroke="#131b38" stroke-width="2.500" stroke-linecap="round"/></svg>Kesits</button></div>
+<div class="bul"><label class="gz" for="ara" id="ara-ad">Yer ara</label><input id="ara" type="search" autocomplete="off" enterkeyhint="search"><button id="zar"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff"/><path d="M20 8l-3.600 8.400L8 20l3.600-8.400z" fill="#8f3a28"/><path d="M8 20l3.600-8.400 4.800 4.800z" fill="#131b38"/></svg><span></span></button></div>
 <div id="bulundu" aria-live="polite"></div>
 <div class="raf" id="raf-ic"></div>
 <footer class="alt"><div><h2>Yürüyerek Uzaklara</h2><p data-en="New issues are on the way.">Yeni sayılar yolda.</p><p data-en="Last updated: December 2026">Son güncelleme: Aralık 2026</p></div></footer>
@@ -114,7 +100,6 @@ header .ad{gap:10px}#geri{order:-1;gap:8px}@media(max-width:640px){header{gap:12
 </style>
 <main id="sayi" hidden></main>
 <div id="uc" aria-hidden="true"></div>
-<dialog id="kesits" aria-label="Kesits"></dialog>
 
 <script>
 /* foto(dosya, [tr, en açıklama], kadraj, [çeken, lisans, kaynak, lisans linki]) */
@@ -265,37 +250,8 @@ $('sec').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('ac'in b
 $('sayi').onclick=e=>{const rb=e.target.closest('[data-r]');if(rb)return rotaBas(rb.closest('.rota'),rb.dataset.r);const ob=e.target.closest('[data-o]');if(ob)return oyna(ob.closest('.oyun'),ob.dataset.o);if(e.target.closest('[data-git]')&&fil){fil='';ft='';sec='';sayi();kaydir()}
  const q=e.target.closest('[data-y]');if(q){const kap=q.closest('.nerede'),i=[...document.querySelectorAll('.nerede')].indexOf(kap),l=kap.querySelector('.harita').scrollLeft,dg=q.tagName==='BUTTON',y=q.dataset.y;sec=sec===y?'':y;const c=SC,g=S.sehirler.indexOf(c);kap.outerHTML=nerede({c,L:c.D.filter(uy),V:c.U.filter(uy),ug:S.id+(g?'-'+c.id:'')+'-ugra'});const y2=document.querySelectorAll('.nerede')[i];const hr=y2.querySelector('.harita');hr.scrollLeft=l;if(dg&&sec){const ig=[...hr.querySelectorAll('.pin')].find(a=>a.dataset.y===y).getBoundingClientRect(),q0=hr.getBoundingClientRect();hr.scrollLeft+=ig.left-q0.left-hr.clientWidth*.35;if(q0.bottom<200)hr.scrollIntoView({block:'center'})}if(dg)y2.querySelector(`button[data-y="${y}"]`).focus({preventScroll:true});return}
  const b=e.target.closest('[data-f],[data-t]');if(!b)return;const o='t'in b.dataset;if(o)ft=b.dataset.t;else{fil=b.dataset.f;ft=''}sec='';sayi();kaydir();$('sayi').querySelector(o?`[data-t="${ft}"]`:`[data-f="${fil}"]`).focus()};
-/* KESİTS: fotoğraflı yerlerden 10 karelik hikâye. SURE: bir karenin saniyesi */
-const KES={sure:7,adet:10};let ks=null,gordu=new Set(),ksBiz=false;
-const ksD=$('kesits'),ksIk={dur:'<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>',oyna:'<path d="M8 5l11 7-11 7z"/>',kapat:'<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/>'},ksSvg=a=>`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ksIk[a]}</svg>`;
-function ksSec(){const tum=(zrL().length?zrL():SAYILAR).flatMap(x=>x.sehirler.flatMap(c=>c.D.filter(d=>d.c&&!d.agir&&(!fI||d.k===fI)).map(d=>({x,c,d}))));
- let H=tum.filter(o=>!gordu.has(o.d));if(H.length<Math.min(KES.adet,tum.length)){gordu=new Set();H=tum}
- const G={};for(const o of H.sort(()=>Math.random()-.5))(G[o.x.id]=G[o.x.id]||[]).push(o);
- const L=[];while(L.length<KES.adet){const son=L.at(-1)?.x.id,U=Object.keys(G).filter(k=>G[k].length),A=U.filter(k=>k!==son);if(!U.length)break;const say2=k=>L.filter(o=>o.x.id===k).length,B=(A.length?A:U).sort(()=>Math.random()-.5).sort((a,b)=>say2(a)-say2(b));L.push(G[B[0]].pop())}
- L.forEach(o=>gordu.add(o.d));return L}
-function ksAc(){if(ksD.open)return;ks={L:ksSec(),i:0,t:0,dur:matchMedia('(prefers-reduced-motion:reduce)').matches,tut:false,yuk:false};document.documentElement.style.overflow='hidden';ksD.showModal();ksCiz();let o=0;const don2=z=>{if(!ks)return;const f=o?Math.min(z-o,100):0;o=z;if(!ks.dur&&!ks.tut&&ks.yuk&&ks.i<ks.L.length){ks.t+=f/1000;const b=ksD.querySelectorAll('.bar b')[ks.i];if(b)b.style.transform=`scaleX(${Math.min(ks.t/KES.sure,1)})`;if(ks.t>=KES.sure)ksGit(1)}requestAnimationFrame(don2)};requestAnimationFrame(don2)}
-function ksKapa(){if(!ksD.open)return;ks=null;ksD.close();ksD.replaceChildren();document.documentElement.style.overflow=''}
-function ksCik(){if(ksBiz){ksBiz=false;history.back()}else location.hash='raf'}
-function ksGit(y){if(!ks)return;const j=ks.i+y;if(j<0){ks.t=0;return}if(j>ks.L.length)return;ks.i=j;ks.t=0;ksCiz()}
-function ksCiz(){const k=n(),{L,i}=ks,bitti=i>=L.length,o=L[Math.min(i,L.length-1)],d=o.d,f=d.c,odak=document.activeElement?.className;ks.yuk=false;
- ksD.innerHTML=`<div class="ks"><img class="ark" src="${f.f}" alt=""><img class="on${oran(f)>.85?' yat':''}" src="${f.f}" alt="${bitti?'':f.a[k]}" style="object-position:${oran(f)>.85?'50% 42%':f.p}"><div class="gol"></div>
- <div class="bar" aria-hidden="true">${L.map((_,j)=>`<i><b style="transform:scaleX(${j<i?1:0})"></b></i>`).join('')}</div>
- <button class="yon g" aria-label="${s('Önceki kare','Previous')}"></button>${bitti?'':`<button class="yon i" aria-label="${s('Sonraki kare','Next')}"></button>`}
- <div class="ust2"><span>Kesits</span>${bitti?'':`<button class="dd"></button>`}<button class="kk" aria-label="${s('Kapat','Close')}">${ksSvg('kapat')}</button></div>
- <div class="kyz">${bitti?`<h2 tabindex="-1">${s('Beğendiğin oldu mu?','Seen something you like?')}</h2><small>${s('Yeni karelere bakabilir ya da dergilere dönebilirsin.','See more places or go back to the magazines.')}</small><button class="dh">${s('10 kare daha','10 more')}</button><button class="kk ikinci">${s('Dergilere dön','Back to the shelf')}</button>`
- :`<p>${o.c.ad[k]}, ${o.x.ad[k]}</p><h2 tabindex="-1">${adi(d)}</h2><small>${d.dk?d.toplu?s(`${Tas(d)} ${d.dk} dk`,`${d.dk} min ${tas(d,1)}`):s(`Yürüyerek ${d.dk} dk`,`${d.dk} min on foot`):s('Yürüyüş buradan başlıyor','The walk starts here')}${d.dk?`, ${o.c.merkez[k]}`:''}</small><a href="#${o.x.id}-${d.id}">${s('Dergide aç','Open in the magazine')}</a>`}</div></div>`;
- ksDd();const im=ksD.querySelector('.on'),ben=ks,yer=i,hazir=()=>{if(ks===ben&&ks.i===yer)ks.yuk=true};im.complete?hazir():(im.onload=im.onerror=hazir);
- const son=L[i+1];if(son)new Image().src=son.d.c.f;(odak&&ksD.querySelector('.'+odak.split(' ').join('.'))||ksD.querySelector('h2')).focus({preventScroll:true})}
-function ksDd(){const b=ksD.querySelector('.dd');if(b){b.innerHTML=ksSvg(ks.dur?'oyna':'dur');b.setAttribute('aria-label',ks.dur?s('Oynat','Play'):s('Durdur','Pause'))}}
-let ksP=null;ksD.addEventListener('pointerdown',e=>{if(ks&&e.target.closest('.yon')){ksP={z:Date.now(),x:e.clientX};ks.tut=true}});
-for(const v of['pointerup','pointercancel'])addEventListener(v,e=>{if(ks)ks.tut=false;if(ksP){ksP.uzun=Date.now()-ksP.z>350;ksP.dx=e.clientX-ksP.x}});
-ksD.addEventListener('contextmenu',e=>{if(e.target.closest('.yon'))e.preventDefault()});
-ksD.addEventListener('click',e=>{const q=c=>e.target.closest(c);if(q('.kk'))return ksCik();if(q('.dd')){ks.dur=!ks.dur;return ksDd()}if(q('.dh')){ks.L=ksSec();ks.i=0;ks.t=0;return ksCiz()}
- const y=q('.yon');if(!y)return;const p=ksP;ksP=null;if(p&&Math.abs(p.dx)>45)return ksGit(p.dx<0?1:-1);if(p?.uzun)return;ksGit(y.classList.contains('g')?-1:1)});
-ksD.addEventListener('keydown',e=>{if(e.key==='ArrowRight')ksGit(1);if(e.key==='ArrowLeft')ksGit(-1)});ksD.addEventListener('cancel',e=>{e.preventDefault();ksCik()});
-$('kes').onclick=()=>{ksBiz=true;location.hash='kesits'};
 /* GEÇİŞ: raf <-> dergi */
-function git(){const h=location.hash.slice(1),kO=ksD.open;if(h==='kesits'){if(S){S=null;SC=null;$('sayi').innerHTML='';document.body.classList.remove('cok','icerde');$('sayi').hidden=$('geri').hidden=true;$('raf-v').hidden=false}return ksAc()}ksKapa();if(kO)ksBiz=false;if(kO&&(!h||h==='raf')){$('kes').focus({preventScroll:true});return}const x=SAYILAR.find(a=>a.id===h.split('-')[0])||null,yeni=x!==S,c=sehirBul(x,h),sd=c!==SC;S=x;SC=c;if(yeni){fil=fI;ft='';oy={};ro={}}if(yeni||sd){sec='';if(S)sayi();else{$('sayi').innerHTML='';document.body.classList.remove('cok')}}
+function git(){const h=location.hash.slice(1),x=SAYILAR.find(a=>a.id===h.split('-')[0])||null,yeni=x!==S,c=sehirBul(x,h),sd=c!==SC;S=x;SC=c;if(yeni){fil=fI;ft='';oy={};ro={}}if(yeni||sd){sec='';if(S)sayi();else{$('sayi').innerHTML='';document.body.classList.remove('cok')}}
  $('raf-v').hidden=!!S;$('sayi').hidden=!S;$('geri').hidden=!S;document.body.classList.toggle('icerde',!!S);kaydir();
  for(const v of['gece','gok','tugla']){const d=S?.tema?.[v];d?document.body.style.setProperty('--'+v,d):document.body.style.removeProperty('--'+v)}
  let e=h.includes('-')&&$(h);if(S&&fil&&h.includes('-')&&!e&&h!==S.id+'-'+SC?.id){fil='';ft='';sayi();kaydir();e=$(h)}if(S&&e)e.scrollIntoView();else scrollTo({top:0,behavior:'instant'})}
